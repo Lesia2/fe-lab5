@@ -1,0 +1,41 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+/* ===== форма ===== */
+.field {
+    margin-bottom: 8px;
+    padding: 4px;
+}
+
+.field label {
+    display: inline-block;
+    width: 120px;
+}
+
+.field input {
+    width: 220px;
+    padding: 3px;
+}
+
+/* рядок форми з помилкою */
+.field.error {
+    background-color: #ffc4c4;
+}
+
+.field.error input {
+    border: 2px solid red;
+}
+
+/* ===== таблиця ===== */
+#grid {
+    border-collapse: collapse;
+}
+
+#grid td {
+    width: 50px;
+    height: 50px;
+    border: 1px solid #333;
+    text-align: center;
+}
